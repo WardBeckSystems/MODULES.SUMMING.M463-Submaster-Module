@@ -18,6 +18,8 @@ Ward-Beck Systems M463, 1972|5. Wiki page: [M463 on WBSps.ca](https://wardbecksy
 
 **For sale:** [2 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Circuit description
 
 From [1974 - M463 - Submaster Module (2).pdf](MANUALS/1974%20-%20M463%20-%20Submaster%20Module%20(2).pdf) pages 4-9 (read by OCR; check against the pages). As data: [`CircuitDescription.json`](CircuitDescription.json).
